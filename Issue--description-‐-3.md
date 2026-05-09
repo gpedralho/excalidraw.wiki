@@ -547,7 +547,7 @@ All user-visible strings in both dialogs are added to the English locale file un
 
 | Field | Value |
 |-------|-------|
-| **PR number** | 11160 |
+| **PR number** | #11160 |
 | **Title** | [Feature] GitHub Integration — Load and Save Excalidraw Files from GitHub Repositories |
 | **Branch** | `gpedralho:feat/git-integration` → `excalidraw:master` |
 | **Commits** | 2 (`feat: add git intgration`, `feat: add translation`) |
