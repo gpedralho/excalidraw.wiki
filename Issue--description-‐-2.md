@@ -1,4 +1,4 @@
-# 1. Issue
+## 1. Issue
 
 **Issue link:** https://github.com/excalidraw/excalidraw/issues/10660
 
