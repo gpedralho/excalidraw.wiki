@@ -21,12 +21,9 @@ A user reported that their save files had grown beyond 5 MB, with no built-in wa
 
 ## 2. Requirements
 
-### Platform
+**Platform:** Web application that runs in the browser. It is also available as a React component library (`packages/excalidraw`) that can be embedded in any web product. The fix is applied exclusively to the `excalidraw-app` layer (the hosted web product at excalidraw.com) for the menu entry, and to `packages/excalidraw` for the action logic.
 
-Excalidraw is a web application that runs in the browser. It is also available as a React component library (`packages/excalidraw`) that can be embedded in any web product. The fix is applied exclusively to the `excalidraw-app` layer (the hosted web product at excalidraw.com) for the menu entry, and to `packages/excalidraw` for the action logic.
-
-### Feature Description
-
+**Feature description:**
 A new menu action — **Purge deleted items** — must be added to the application's main menu. The feature must:
 
 - Be accessible from the main (hamburger) menu, grouped near the existing **Clear canvas** action.
