@@ -2,10 +2,9 @@
 
 **Issue link:** https://github.com/excalidraw/excalidraw/issues/11120
 
-**PR:** [#11127 — feat: add "Purge deleted items" menu action](https://github.com/excalidraw/excalidraw/pull/11127)
-
 **Branch:** [feat/purge-deleted-elements](https://github.com/gpedralho/excalidraw/tree/feat/purge-deleted-elements)
 
+**PR:** [#11127 — feat: add "Purge deleted items" menu action](https://github.com/excalidraw/excalidraw/pull/11127)
 
 **Description:**
 Excalidraw never physically removes elements when the user deletes them. Instead, elements are kept in the scene file with the flag `isDeleted: true`, which is necessary to support undo/redo and live collaboration synchronisation. Over time, as users repeatedly create and delete elements, these soft-deleted entries accumulate in the file, causing it to grow significantly.
