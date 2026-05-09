@@ -2,9 +2,9 @@
 
 **Issue link:** https://github.com/excalidraw/excalidraw/issues/10660
 
-**PR:** [[Feature] Implement Bounded Canvas Constraints](https://github.com/excalidraw/excalidraw/pull/11159)
-
 **Branch:** [feat/limit-canva](https://github.com/gpedralho/excalidraw/tree/feat/limit-canva)
+
+**PR:** [[Feature] Implement Bounded Canvas Constraints](https://github.com/excalidraw/excalidraw/pull/11159)
 
 **Description:**
 A user reported that Excalidraw's canvas is infinite by design, but certain use cases require a bounded, finite canvas — for instance, constraining a whiteboard to a fixed-size area (e.g., a specific slide, a form, or a bounded workspace). The issue asked whether a canvas size limit was possible, either as a built-in option or a library prop exposed to integrators.
