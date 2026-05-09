@@ -31,7 +31,7 @@ The feature adds a GitHub integration layer to the Excalidraw web app. It must a
 **User story:**
 > As a developer who stores architecture diagrams alongside my source code, I want to load and save Excalidraw files directly from and to my GitHub repositories, so that I can keep my diagrams version-controlled without leaving the Excalidraw interface.
 
-## Screenshots
+### Screenshots
 - Home screen with the option to load a file from GitHub
 <img width="1509" height="680" alt="image" src="https://github.com/user-attachments/assets/7177ccb6-c680-45e9-a256-725e26fbd637" />
 
