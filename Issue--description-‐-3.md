@@ -2,9 +2,9 @@
 
 **Issue link:** https://github.com/excalidraw/excalidraw/issues/10975
 
-**PR:** [[Feature] GitHub Integration — Load and Save Excalidraw Files from GitHub Repositories](https://github.com/excalidraw/excalidraw/pull/11160)
-
 **Branch:** [feat/git-integration](https://github.com/gpedralho/excalidraw/tree/feat/git-integration)
+
+**PR:** [[Feature] GitHub Integration — Load and Save Excalidraw Files from GitHub Repositories](https://github.com/excalidraw/excalidraw/pull/11160)
 
 **Description:**
 Users of Excalidraw have no built-in way to persist their diagrams to a version-controlled location. When working on technical documentation, architecture diagrams, or any drawing that should live alongside source code, users must manually export a `.excalidraw` file and commit it themselves. There is no integrated workflow for loading an existing diagram from a repository or saving updates back to it.
