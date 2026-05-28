@@ -105,9 +105,9 @@ The project is well-structured and actively maintained, but there are areas that
 | Documentation | 4/5 | Good README and contribution guides, but lacks deeper architectural documentation |
 | Source Code | 4/5 | Clean, modular TypeScript code, but complex in some areas |
 | Issue Tracking | 3/5 | Many open issues, not all well-prioritized |
-| Community Support | 5/5 | Very active community and contributors |
+| Community Support | 5/5 | Active community and contributors |
 | Testing | 3/5 | Testing exists but could be expanded |
-| CI/CD & Tooling | 4/5 | Modern development practices in place |
+| CI/CD & Tooling | 4/5 | Modern development practices in place, but could be further optimized |
 
 ### Analysis of Maintainability
 
@@ -125,25 +125,18 @@ The project is well-structured and actively maintained, but there are areas that
 - Lack of deep architectural documentation
 - Testing coverage could be improved
 
+
 ### Suggested Improvements
 
-#### Documentation
+| Artefact | Suggested Improvements |
+|----------|------------------------|
+| Documentation | Add architectural diagrams to better explain system design (e.g., system design overview) <br/> Improve onboarding guides for new contributors |
+| Source Code | Improve comments in complex parts of the codebase<br/> Reduce complexity in critical logic areas where possible |
+| Issue Tracking | Improve labeling and prioritization of issues <br/> Close outdated or inactive issues to reduce noise |
+| Community Support | Add clearer guidance for new contributors (e.g., “good first issues” and “help wanted” issues)<br/> Improve triage process for issues and pull requests to ensure faster responses |
+| Testing | Increase automated test coverage<br/> Expand regression testing to catch more issues earlier |
+| CI/CD & Tooling | Add more automated checks in the CI pipeline (e.g., regression tests)<br/> Improve CI/CD documentation for contributors <br/> Reduce CI execution time to speed up feedback during development |
 
-- Add architectural diagrams (e.g., system design overview)
-- Improve onboarding guides for new contributors
-
-#### Issue Management
-
-- Better labeling and prioritization of issues
-- Close outdated or inactive issues
-
-#### Testing
-
-- Increase automated test coverage
-
-#### Codebase
-
-- Improve code comments in critical areas
 
 ### Final Maintainability Verdict
 
